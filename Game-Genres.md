@@ -20,5 +20,7 @@ If you are unfamiliar, 4X generally refers to empire type games that require the
 
 This one might often go overlooked, but when developing a game that is replicating a real sport, it is vital to be aware of how real players and coaches will arrange themselves and each other in order to maximize their chances of victory. It is actually quite useful that real world formations exist and can be modeled for these types of games.
 
+## Increase Difficulty with Formations
+
 In reality, any game that aims to give the player a challenge rather than simply allowing them to mow down hoards of enemies then they can make use of the formations technique. The real world has proven that armies, teams, or any sort of competitive organization can give themselves an edge over the rest by making the use of formations technique.
 
