@@ -4,6 +4,8 @@ Welcome to the Artificial-Intelligence-in-Video-Games-Formations-Technique wiki!
 
 When dealing with AI within a game, it is often desirable for those characters to appear as intelligent as possible with their decision making to help immerse the player into the world. In games where battles take place or there is some sense of competition between two or more forces, this fact becomes all the more true. However, when dealing with large numbers of AI characters who each have to make decisions that appear realistic, they might individually make sense, but watching the entire group act at once will not always be as satisfactory. To overcome this, game developers can make use of formations. “A formation is defined as an arrangement or disposition of units” (Sander). 
 
+_Example of a Support Formation: Stay in range of my allies while keeping my allies between me and the enemy._
+
 ![](https://media.indiedb.com/images/articles/1/153/152250/auto/support.png)
 
 _Image from the Squad Formations tab of the site page for the game Kyn by Tangrin_
