@@ -8,8 +8,14 @@ _Example of a Support Formation: Stay in range of my allies while keeping my all
 
 ![](https://media.indiedb.com/images/articles/1/153/152250/auto/support.png)
 
-_Image from the Squad Formations tab of the site page for the game Kyn by Tangrin_
+_Image from the Squad Formations tab of the site page for the game Kyn by Tangrin at https://www.indiedb.com/games/kyn/news/squad-formations_
 
 Within certain types of games, it might be desirable for a group of characters to move in a seemingly coordinated fashion. This type of coordinated movement can be achieved in two ways, either separately or at the same time. The first way is by having the characters make individual decisions and have each of these decisions work together or to have the entire group make one decision for the best course of action. In the latter case, this type of coordinated movement is also known as formation motion. “Formation motion is the movement of a group of characters so that they retain some group organization” (Millington). 
+
+_The two means of Ai coordinated movement_
+
+![](https://www.gamasutra.com/features/19990129/02move03.jpg)
+
+_Visualization of code Listing 3 from https://www.gamasutra.com/view/feature/3314/coordinated_unit_movement.php?print=1_
 
 Formations offer the ability to control the organization, the scale, the difficulty, and many other factors of a group of Ai controlled characters in a video game. By controlling organization a developer becomes capable of replicating real-world tactics that have been used in actual armies from any stage of history. By controlling the scale, the formations can be used to hide how formidable a group of enemy units actual is versus how difficult the player might perceive them to be. The more organized and the larger the scale of a group of enemy units, the more difficult it will become for the player to find a way to overcome them. Even in a virtual world-space, it is true to fact that formations provide greater odds of success in any sort of conflict between opposing forces.
