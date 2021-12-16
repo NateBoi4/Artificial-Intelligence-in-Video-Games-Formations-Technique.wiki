@@ -16,6 +16,6 @@ _The two means of Ai coordinated movement_
 
 ![](https://www.gamasutra.com/features/19990129/02move03.jpg)
 
-_Visualization of code Listing 3 from https://www.gamasutra.com/view/feature/3314/coordinated_unit_movement.php?print=1_
+_Visualization of code Listing 3 from https://www.gamedeveloper.com/programming/implementing-coordinated-movement_
 
 Formations offer the ability to control the organization, the scale, the difficulty, and many other factors of a group of Ai controlled characters in a video game. By controlling organization a developer becomes capable of replicating real-world tactics that have been used in actual armies from any stage of history. By controlling the scale, the formations can be used to hide how formidable a group of enemy units actual is versus how difficult the player might perceive them to be. The more organized and the larger the scale of a group of enemy units, the more difficult it will become for the player to find a way to overcome them. Even in a virtual world-space, it is true to fact that formations provide greater odds of success in any sort of conflict between opposing forces.
